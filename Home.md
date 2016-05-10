@@ -16,5 +16,5 @@ The software will help you map weights to criteria and alternatives, yielding a 
 ---
 
 ## Authors
-Henrique Jung de Carvalho - Graduate of Computer Engineering<br>
+Henrique Jung de Carvalho - Computer Engineering student<br>
 Ricardo M. Czekster - Associate Professor of UNISC<br>
