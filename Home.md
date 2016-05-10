@@ -1,5 +1,5 @@
 # Welcome to the decisorGUI wiki!<br>
-## # Introduction
+## Introduction
 **decisorGUI** uses AHP (_Analytic Hierarchy Process_) to evaluate and help decision making process, interactively.<br>
 To use the software, you must have the following:<br>
 1. An **Objective**<br>
