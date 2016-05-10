@@ -1,5 +1,5 @@
-# Welcome to the decisorGUI wiki!
-<br>
+# Welcome to the decisorGUI wiki!<br>
+## # Introduction
 **decisorGUI** uses AHP (_Analytic Hierarchy Process_) to evaluate and help decision making process, interactively.<br>
 To use the software, you must have the following:<br>
 1. An **Objective**<br>
@@ -9,3 +9,7 @@ To use the software, you must have the following:<br>
 The software will help you map weights to criteria and alternatives, yielding a result vector that shows which alternative to pick according to a model.<br>
 
 [Download decisorGUI here!](https://github.com/unisc/decisorGUI/archive/Decisor-GUI-v1.0.zip)
+
+## Authors:
+Henrique Jung de Carvalho - Computer Engineering
+Ricardo M. Czekster - Assistant Professor
