@@ -10,6 +10,6 @@ The software will help you map weights to criteria and alternatives, yielding a 
 
 [Download decisorGUI here!](https://github.com/unisc/decisorGUI/archive/Decisor-GUI-v1.0.zip)
 
-## Authors:
+## Authors
 Henrique Jung de Carvalho - Graduate of Computer Engineering<br>
 Ricardo M. Czekster - Assistant Professor of UNISC<br>
