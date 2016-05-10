@@ -1,3 +1,3 @@
-**UNISC **- University of Santa Cruz do Sul
-**PPGSPI **- Undergraduate Program in Processes and Industrial Systems
-**DCOMP **- Department of Computer Science
+**UNISC **- University of Santa Cruz do Sul<br>
+**PPGSPI **- Undergraduate Program in Processes and Industrial Systems<br>
+**DCOMP **- Department of Computer Science<br>
