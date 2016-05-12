@@ -11,7 +11,8 @@ The software will help you map weights to criteria and alternatives, yielding a 
 
 ---
 
-[Download installer for decisorGUI (v1.0) - MS-Windows](https://github.com/unisc/decisorGUI/archive/Decisor-GUI-v1.0.zip)
+[Download installer for decisorGUI (v1.0) - MS-Windows MSI file](https://github.com/unisc/decisorGUI/archive/Decisor-GUI-v1.0.exe)
+[Download compressed files for decisorGUI (v1.0) - ZIP file](https://github.com/unisc/decisorGUI/archive/Decisor-GUI-v1.0.zip)
 
 ---
 
