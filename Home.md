@@ -11,7 +11,7 @@ The software will help you map weights to criteria and alternatives, yielding a 
 
 ---
 
-[See latest releases](https://github.com/unisc/decisorGUI/releases)<br>
+[See latest software releases](https://github.com/unisc/decisorGUI/releases)<br>
 
 ---
 
