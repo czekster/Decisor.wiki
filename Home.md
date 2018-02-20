@@ -1,4 +1,4 @@
-# Welcome to the decisorGUI wiki!<br>
+# Welcome to the **Decisor** software wiki!<br>
 If you would like to see the [User Manual](https://github.com/unisc/decisorGUI/wiki/User-Manual), please feel free to access it anytime.
 
 ## Introduction
