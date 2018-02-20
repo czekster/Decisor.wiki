@@ -1,0 +1,1 @@
+[AHP at Wikipedia](https://en.wikipedia.org/wiki/Analytic_hierarchy_process)
