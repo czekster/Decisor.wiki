@@ -1,10 +1,10 @@
 # Features
 **Decisor** has many interesting functionalities, such as:
 * Easy pairwise comparisons among criteria and alternatives
-* Group Decision Making
-* Different scales for judgements
-* B.O.C.R. Analysis (Benefits-Opportunities-Costs-Risks)
-* Easy export to CSV format
+* [Group Decision Making](https://github.com/unisc/decisorGUI/wiki/Features#group-decisions)
+* [Different scales for judgements](https://github.com/unisc/decisorGUI/wiki/Features#different-scales)
+* [B.O.C.R. Analysis (Benefits-Opportunities-Costs-Risks)](https://github.com/unisc/decisorGUI/wiki/Features#bocr-analysis)
+* [Easy export to CSV format](https://github.com/unisc/decisorGUI/wiki/Features#easy-export)
 
 ## Group Decisions
 Suppose you have a model and several experts or stakeholders, each contributing with a particular set of judgement. How to take into account the amount of pairwise comparisons and integrate it to a single model?
