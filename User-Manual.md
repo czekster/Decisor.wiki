@@ -1,6 +1,14 @@
 The **Decisor** software is a very intuitive and simple tool to model decision problems using AHP.
 We will be using a dummy model (very simple) (located at the /Examples folder) and also the model decribed by in the [Wikipedia-AHP](https://en.wikipedia.org/wiki/Analytic_hierarchy_process) page, where a decision model to hire someone is under consideration.
 
+### Quick links
+* [Start screen](https://github.com/unisc/decisorGUI/wiki/User-Manual/_edit#start-screen)
+* [Creating a simple model](https://github.com/unisc/decisorGUI/wiki/User-Manual#creating-a-simple-model)
+* [Pairwise Comparisons](https://github.com/unisc/decisorGUI/wiki/User-Manual#pairwise-comparisons)
+* [Using pairwise comparisons](https://github.com/unisc/decisorGUI/wiki/User-Manual#entering-pairwise-comparisons-into-the-dummy-model)
+* [Working with sophisticated models](https://github.com/unisc/decisorGUI/wiki/User-Manual#working-with-more-sophisticated-models)
+* [Features](https://github.com/unisc/decisorGUI/wiki/Features)
+
 ## Start screen
 ![Start Screen](https://github.com/unisc/decisorGUI/blob/master/images/start-screen.png)
 
