@@ -1,5 +1,5 @@
 # Welcome to the decisorGUI wiki!<br>
-[User Manual](https://github.com/unisc/decisorGUI/blob/master/user-manual.md)
+If you would like to see the [User Manual](https://github.com/unisc/decisorGUI/blob/master/user-manual.md), please feel free to access it anytime.
 
 ## Introduction
 This is a short manual for the software called **Decisor**, main funcionalities and how to use it, in general.
