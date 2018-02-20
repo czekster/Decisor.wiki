@@ -15,6 +15,11 @@ The software will help you map weights to criteria and alternatives, yielding a 
 
 ---
 
+[Readme](https://github.com/unisc/decisorGUI/blob/master/README.md)
+[User Manual](https://github.com/unisc/decisorGUI/edit/master/user-manual.md)
+
+---
+
 ## Authors
 Henrique Jung de Carvalho - Computer Engineering student - henrique.jung94 [at] gmail.com<br>
 Ricardo M. Czekster - Associate Professor of UNISC - ricardoc [at] unisc.br<br>
