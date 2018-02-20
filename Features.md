@@ -1,4 +1,3 @@
-# Features
 **Decisor** has many interesting functionalities, such as:
 * Easy pairwise comparisons among criteria and alternatives
 * [Group Decision Making](https://github.com/unisc/decisorGUI/wiki/Features#group-decisions)
