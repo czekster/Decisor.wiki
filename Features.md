@@ -12,8 +12,8 @@ Suppose you have a model and several experts or stakeholders, each contributing 
 
 ## Different Scales
 The tool support the use of multiple scales, beyond the original Judgement Scales originally conceived by T. L. Saaty in his seminal work.
-For example, clicking in "Settings > Set Scale" a modal window surfaces (next figure) showing uses with some possibilities:
-![Different scales](https://github.com/unisc/decisorGUI/blob/master/images/features-multi-scales.png)
+For example, clicking in _Settings > Set Scale_ a modal window surfaces (next figure) showing uses with some possibilities:
+![Different scales](https://github.com/unisc/decisorGUI/blob/master/images/features-multi-scale.png)
 
 This scales are defined and explained in the following reference:
 Review of the main developments in the analytic hierarchy process, by Alessio Ishizaka & Ashraf Labib.
@@ -21,9 +21,10 @@ Review of the main developments in the analytic hierarchy process, by Alessio Is
 [https://doi.org/10.1016/j.eswa.2011.04.143](https://doi.org/10.1016/j.eswa.2011.04.143)
 
 ## B.O.C.R. Analysis
-Under "Analysis > B.O.C.R. > New" the user could create a Benefit-Opportunities-Costs-Risks analysis, for example:
+Under _Analysis > B.O.C.R. > New_ the user could create a Benefit-Opportunities-Costs-Risks analysis, for example:
 ![BOCR analysis](https://github.com/unisc/decisorGUI/blob/master/images/features-bocr-main.png)
-The user uses the input fields to enter values according to specific analysis (for example, costs), and then, he should select a formula that will be used in conjunction with previously computed weight values, where possibilities are:
+
+The user enter values in the input fields according to specific analysis (for example, costs), and then, he/she should select a formula that will be used in conjunction with previously computed weight values, where possibilities are:
 a) Addititive(negative)
 b) Addititive(reciprocal)
 c) Multiplicative
@@ -35,8 +36,15 @@ The process functions as follows: Decisor will take the input provided by the us
 
 B.O.C.R. analysis is a powerful tool for complex decisions, since it uses advantagens (benefits, opportunities) and disadvantages (costs, risks) and present the user with a numerical value that could indicate a course of action or a direction to follow according to the computed values.
 
+Next figure shows a simple Cost analysis using the Additive(reciprocal) formula for B.O.C.R., where the user has assigned some values to each alternative ($5000 for Tom, $10000 for Dick, and $7000 for Harry):
+![BOCR usage](https://github.com/unisc/decisorGUI/blob/master/images/bocr-usage.png)
+
+It should be mentioned that the list of criteria for the leader example **did not** consider costs, because this can be done in a B.O.C.R. analysis.
+
+It is possible to see that the tool has used the b) formula and a new set of numerical values is presented, where the alternative "Tom" is better (e.g. yields the highest B.O.C.R. value) despite the fact that its weight vector value was not the highest one (it was the alternative "Dick" - the one with the highest rank if one disregards B.O.C.R. analysis altogether and choose to use only AHP analysis). Now, when costs was assigned, the better alternative has shifted towards another one, and it could potentially change the previous decision that was made.
+
 ## Easy Export
-The tool allow to export the model and results to a MS-Excel csv (Comma Separated Values) file. The user must click on "File > Save Report" and then the tool will ask for a file name and folder to create the file containing the results. After the user has chosen this options, the tool will create a new file and the contents will be just like (for the leader model, for example):
+The tool allow to export the model and results to a MS-Excel csv (Comma Separated Values) file. The user must click on _File > Save Report_ and then the tool will ask for a file name and folder to create the file containing the results. After the user has chosen this options, the tool will create a new file and the contents will be just like (for the leader model, for example):
 <pre>
 Objective:;
 Matrizes:
