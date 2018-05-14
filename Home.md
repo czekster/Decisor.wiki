@@ -1,5 +1,5 @@
 # Welcome to the **Decisor** software wiki!<br>
-If you would like to see the [User Manual](https://github.com/unisc/decisorGUI/wiki/User-Manual), please feel free to access it anytime.
+If you would like to see the [User Manual](https://github.com/czekster/Decisor/wiki/User-Manual), please feel free to access it anytime.
 
 ## Introduction
 This is a short manual for the software called **Decisor**, main funcionalities and how to use it, in general.
@@ -29,7 +29,7 @@ Our software is suited for decision problems with multiple criteria and alternat
 
 ## AHP basic notions
 A model is comprised by three 'entities': an **O**bjective, a list of **C**riteria, and a list of **A**lternatives.
-![AHP model](https://github.com/unisc/decisorGUI/blob/master/images/model-ahp.png)
+![AHP model](https://github.com/czekster/Decisor/blob/master/images/model-ahp.png)
 
 After defining the model, the modeller should assign judgements between criteria and then, per criterion, judgements among alternatives. This process is called pairwise comparison and it involves selection relative weights (from several scales, the simplest one been originally defined by T. L. Saaty as odd numbers from 1 to 9 - even numbers could be used as well as intermediary values), filling the internal matrices accordingly. 
 
@@ -48,7 +48,7 @@ Decision problems usually arises on several domain applications, such as:
 And several other problems. The strength of AHP is its ability to easily create a model and extract actionable inferences, aiding enourmously decision making.
 
 ## User manual
-Please, take a look at the [User Manual](https://github.com/unisc/decisorGUI/wiki/User-Manual) for further information on how to use the software.
+Please, take a look at the [User Manual](https://github.com/czekster/Decisor/wiki/User-Manual) for further information on how to use the software.
 
 ---
 
