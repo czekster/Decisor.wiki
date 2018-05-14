@@ -1,6 +1,8 @@
 The **Decisor** software is a very intuitive and simple tool to model decision problems using AHP.
 We will be using a dummy model (very simple) (located at the /Examples folder) and also the model decribed by in the [Wikipedia-AHP](https://en.wikipedia.org/wiki/Analytic_hierarchy_process) page, where a decision model to hire someone is under consideration.
 
+* [Download Decisor here](https://github.com/czekster/Decisor/releases)
+
 ### Quick links
 * [Start screen](https://github.com/czekster/Decisor/wiki/User-Manual/_edit#start-screen)
 * [Creating a simple model](https://github.com/czekster/Decisor/wiki/User-Manual#creating-a-simple-model)
