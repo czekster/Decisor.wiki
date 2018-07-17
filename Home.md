@@ -3,6 +3,9 @@ If you would like to see the [User Manual](https://github.com/czekster/Decisor/w
 
 * [Download Decisor here](https://github.com/czekster/Decisor/releases)
 
+## How to cite?
+Ricardo M. Czekster, Henrique Jung de Carvalho, Gabriela Zucchetti Kessler, Liane Mahlmann Kipper, Thais Webber. **Decisor: A software tool to drive complex decisions with Analytic Hierarchy Process.** International Journal of Information Technology & Decision Making, [DOI: 10.1142/S0219622018500360](https://doi.org/10.1142/S0219622018500360).
+
 ## Introduction
 This is a short manual for the software called **Decisor**, main funcionalities and how to use it, in general.
 
