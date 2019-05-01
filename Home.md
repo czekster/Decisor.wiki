@@ -58,5 +58,5 @@ Please, take a look at the [User Manual](https://github.com/czekster/Decisor/wik
 ---
 
 ## Authors
-Henrique Jung de Carvalho - Computer Engineering student - henrique.jung94 [at] gmail.com<br>
-Ricardo M. Czekster - Associate Professor of UNISC - ricardoc [at] unisc.br<br>
+Henrique Jung de Carvalho - Computer Engineering student - henrique.jung94 [at] gmail [dot] com<br>
+Ricardo M. Czekster - Principal Investigator - rczekster [at] gmail [dot] com<br>
