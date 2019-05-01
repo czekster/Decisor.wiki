@@ -1,3 +1,1 @@
-UNISC - University of Santa Cruz do Sul<br>
-PPGSPI - Graduate Program in Processes and Industrial Systems<br>
-DCOMP - Department of Computer Science<br>
+Author's thank the support of CNPq Process Number 403294/2016-9.
