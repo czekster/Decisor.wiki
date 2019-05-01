@@ -85,4 +85,4 @@ Lambda Max;3.02914
 One, in close inspection, can see that a structured file was created using semicolons (';'), a file that is easily opened by MS-Excel (the user must use MS-Excel's features to break the semicolons into columns in a spreadsheet - Data to columns).
 
 ***
-This ends our features section. Please, feel free to contact us and suggest new features for next releases (ricardoc at unisc dot br).
+This ends our features section. Please, feel free to contact us and suggest new features for next releases (rczekster [at] gmail [dot] com).
