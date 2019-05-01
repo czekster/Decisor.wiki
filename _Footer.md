@@ -1,1 +1,1 @@
-Author's thank the support of CNPq Process Number 403294/2016-9.
+Authors thank the support of CNPq Process Number 403294/2016-9.
